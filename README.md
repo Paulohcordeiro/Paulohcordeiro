@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://fabcampo.com.br"><img src="https://img.shields.io/badge/Campo_Digital-1F7A8C?style=for-the-badge" alt="Campo Digital"></a>
+  <a href="https://www.linkedin.com/in/paulo-henrique-cordeiro/"><img src="https://img.shields.io/badge/LinkedIn-12355B?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -14,11 +15,20 @@ Sou professor e coordenador do Curso Técnico em Informática na EEMPC Francisco
 
 Meu trabalho une sala de aula, coordenação de curso e desenvolvimento de soluções digitais para a escola pública.
 
+- 🎓 Graduado em Análise e Desenvolvimento de Sistemas.
+- 🧠 Especialista em Ciência de Dados e Inteligência Artificial.
 - 🏫 Coordenação do Curso Técnico em Informática.
 - 👨‍🏫 Ensino de programação, desenvolvimento web e banco de dados.
 - 💻 Desenvolvimento de sistemas, portais e jogos educacionais.
 - 🌱 Orientação de projetos de estudantes.
 - 📘 Autor do eBook *Do Giz ao Pixel: A Arte de Criar Prompts*.
+
+## 🏆 Conquistas
+
+**3º lugar na fase estadual do Ceará Científico 2026**, com o projeto [Campo Digital](https://fabcampo.com.br), desenvolvido com estudantes sob minha orientação.
+
+- **Categoria:** Ensino Médio, Ações Afirmativas / Escola do Campo.
+- **Área:** Robótica, Automação e Aplicação das TIC.
 
 ## 💻 Tecnologias e ferramentas
 
@@ -70,7 +80,9 @@ Sistema de Diagnóstico da Educação Profissional do Ceará, organizado por com
 
 Em desenvolvimento | MVP em piloto controlado.
 
-[![Código fonte](https://img.shields.io/badge/Código_fonte-1F7A8C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paulocunha1009/SIDEP-CE)
+**Colaboração:** [Yole Aragão](https://github.com/yolearagao).
+
+Código-fonte privado.
 
 ### AISTUDYTEC
 
@@ -78,7 +90,9 @@ Plataforma de estudo para o Ensino Médio e cursos técnicos: a IA propõe o mat
 
 **Tecnologias:** React, Supabase, PostgreSQL e Google Gemini.
 
-[![Código fonte](https://img.shields.io/badge/Código_fonte-1F7A8C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/paulocunha1009/aistudytec)
+**Colaboração:** [Yole Aragão](https://github.com/yolearagao).
+
+Código-fonte privado.
 
 ### Clique Bom
 
