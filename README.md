@@ -9,21 +9,17 @@
 
 ---
 
-## 🎓 Sobre mim
+## Sobre mim
 
-Sou professor e coordenador do Curso Técnico em Informática na EEMPC Francisco Araújo Barros, escola do campo no Ceará, e analista de sistemas.
+Sou professor e coordenador do Curso Técnico em Informática na EEMPC Francisco Araújo Barros, uma escola do campo em Itarema, no Ceará. Também sou analista de sistemas.
 
-Comecei na área técnica, com suporte, implantação de sistemas e banco de dados. Desde 2017 estou na educação, e hoje junto as duas experiências: coordeno, ensino e desenvolvo tecnologia para a escola pública, com os estudantes como autores.
+Comecei no suporte técnico, implantando sistema em cliente, dando treinamento e resolvendo problema de banco de dados. Em 2017 fui para a sala de aula e me encontrei na educação.
 
-### O que faço hoje
+Hoje dou aula de programação, desenvolvimento web e banco de dados, coordeno o curso, acompanho estágio e TCC e oriento os projetos dos alunos. Também desenvolvo sistemas, portais e jogos voltados para a educação.
 
-- 🏫 **Coordenação:** planejamento do curso, orientação de professores, avaliação por competências, estágios e TCCs.
-- 👨‍🏫 **Ensino:** programação, desenvolvimento web e banco de dados.
-- 💻 **Desenvolvimento:** sistemas, portais e jogos educacionais.
-- 🌱 **Orientação:** projetos de pesquisa e tecnologia com estudantes.
-- 📘 **Autoria:** eBook *Do Giz ao Pixel: A Arte de Criar Prompts*.
+Sou autor do eBook *Do Giz ao Pixel: A Arte de Criar Prompts*.
 
-## 🧭 Trajetória
+## Trajetória
 
 | Período | Atuação | Instituição |
 |---|---|---|
@@ -35,21 +31,18 @@ Comecei na área técnica, com suporte, implantação de sistemas e banco de dad
 | 2013 – 2014 | Analista de suporte técnico | A G Lemos |
 | 2012 – 2013 | Estágio em programação e análise de sistemas | A G Desenvolvimento Profissional |
 
-## 📚 Formação
+## Formação
 
-- **Pós-graduação** em Ciência de Dados e Inteligência Artificial, Anhanguera (2024)
-- **Graduação** em Análise e Desenvolvimento de Sistemas, Estácio (2019)
-- **Técnico em Informática**, Microlins (2008)
-- **Cursos:** Governança de TI, ITIL e COBIT (Fundação Bradesco) e Desenvolvimento de Líderes (Gomes de Matos, 2017)
+- Pós-graduação em Ciência de Dados e Inteligência Artificial, Anhanguera (2024)
+- Graduação em Análise e Desenvolvimento de Sistemas, Estácio (2019)
+- Técnico em Informática, Microlins (2008)
+- Cursos de Governança de TI, ITIL e COBIT (Fundação Bradesco) e Desenvolvimento de Líderes (Gomes de Matos, 2017)
 
-## 🏆 Conquistas
+## Conquistas
 
-**3º lugar na fase estadual do Ceará Científico 2026**, com o projeto [Campo Digital](https://fabcampo.com.br), desenvolvido com estudantes sob minha orientação.
+O [Campo Digital](https://fabcampo.com.br), projeto que orientei com os alunos, ficou em 3º lugar na fase estadual do Ceará Científico 2026, na categoria Ações Afirmativas / Escola do Campo, área de Robótica, Automação e Aplicação das TIC.
 
-- **Categoria:** Ensino Médio, Ações Afirmativas / Escola do Campo.
-- **Área:** Robótica, Automação e Aplicação das TIC.
-
-## 💻 Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 ### Desenvolvimento
 
@@ -74,11 +67,11 @@ Comecei na área técnica, com suporte, implantação de sistemas e banco de dad
 
 ---
 
-## 🚀 Projetos selecionados
+## Projetos selecionados
 
 ### Campo Digital
 
-Portal educacional do Assentamento Lagoa do Mineiro, feito com estudantes. 🏆 3º lugar na fase estadual do Ceará Científico 2026.
+Portal educacional do Assentamento Lagoa do Mineiro, feito com estudantes. 3º lugar na fase estadual do Ceará Científico 2026.
 
 - Memória, produção agrícola e plantas da comunidade.
 - Assistente de inteligência artificial.
@@ -126,11 +119,9 @@ Jogo digital acessível para estimular e acompanhar habilidades motoras de pesso
 
 ---
 
-## 🎯 Áreas de interesse
+## Áreas de interesse
 
 - Educação Profissional e Tecnológica
 - Avaliação por competências
 - Inteligência artificial na educação
 - Educação do campo e inclusão digital
-
-<p align="center"><em>Tecnologia que nasce na escola pública.</em></p>
