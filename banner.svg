@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Paulo Henrique Cordeiro: Educação Profissional, Tecnologia e Inovação">
+  <rect width="1200" height="400" fill="#F4F7FB"/>
+  <path d="M0 0H190L70 400H0Z" fill="#12355B"/>
+  <path d="M190 0H214L94 400H70Z" fill="#E0A030"/>
+  <path d="M1200 400H1010L1130 0H1200Z" fill="#12355B"/>
+  <path d="M1010 400H986L1106 0H1130Z" fill="#1F7A8C"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="600" y="150" font-size="56" font-weight="700" fill="#12355B">Paulo Henrique Cordeiro</text>
+    <text x="600" y="322" font-size="27" font-style="italic" fill="#1F7A8C">Tecnologia que nasce na escola pública.</text>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="202" font-size="23" letter-spacing="3" fill="#8A5A00">EDUCAÇÃO PROFISSIONAL • TECNOLOGIA • INOVAÇÃO</text>
+    <rect x="300" y="226" width="600" height="2" fill="#1F7A8C"/>
+    <text x="600" y="270" font-size="25" fill="#12355B">Professor e Coordenador | Técnico em Informática</text>
+  </g>
+</svg>
