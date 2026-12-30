@@ -11,17 +11,36 @@
 
 ## 🎓 Sobre mim
 
-Sou professor e coordenador do Curso Técnico em Informática na EEMPC Francisco Araújo Barros, escola do campo no Ceará, e atuo na Educação Profissional e Tecnológica (EPT). Também sou analista de sistemas.
+Sou professor e coordenador do Curso Técnico em Informática na EEMPC Francisco Araújo Barros, escola do campo no Ceará, e analista de sistemas.
 
-Meu trabalho une sala de aula, coordenação de curso e desenvolvimento de soluções digitais para a escola pública.
+Comecei na área técnica, com suporte, implantação de sistemas e banco de dados. Desde 2017 estou na educação, e hoje junto as duas experiências: coordeno, ensino e desenvolvo tecnologia para a escola pública, com os estudantes como autores.
 
-- 🎓 Graduado em Análise e Desenvolvimento de Sistemas.
-- 🧠 Especialista em Ciência de Dados e Inteligência Artificial.
-- 🏫 Coordenação do Curso Técnico em Informática.
-- 👨‍🏫 Ensino de programação, desenvolvimento web e banco de dados.
-- 💻 Desenvolvimento de sistemas, portais e jogos educacionais.
-- 🌱 Orientação de projetos de estudantes.
-- 📘 Autor do eBook *Do Giz ao Pixel: A Arte de Criar Prompts*.
+### O que faço hoje
+
+- 🏫 **Coordenação:** planejamento do curso, orientação de professores, avaliação por competências, estágios e TCCs.
+- 👨‍🏫 **Ensino:** programação, desenvolvimento web e banco de dados.
+- 💻 **Desenvolvimento:** sistemas, portais e jogos educacionais.
+- 🌱 **Orientação:** projetos de pesquisa e tecnologia com estudantes.
+- 📘 **Autoria:** eBook *Do Giz ao Pixel: A Arte de Criar Prompts*.
+
+## 🧭 Trajetória
+
+| Período | Atuação | Instituição |
+|---|---|---|
+| 2025 – hoje | Professor e Coordenador do Técnico em Informática | Instituto Centec |
+| 2017 – 2025 | Professor | SEDUC-CE |
+| 2024 | Tutor presencial de Análise e Desenvolvimento de Sistemas | Grupo Cogna |
+| 2016 – 2017 | Analista de suporte técnico | Grupo Social Clube |
+| 2014 | Analista de suporte técnico | WM Soluções |
+| 2013 – 2014 | Analista de suporte técnico | A G Lemos |
+| 2012 – 2013 | Estágio em programação e análise de sistemas | A G Desenvolvimento Profissional |
+
+## 📚 Formação
+
+- **Pós-graduação** em Ciência de Dados e Inteligência Artificial, Anhanguera (2024)
+- **Graduação** em Análise e Desenvolvimento de Sistemas, Estácio (2019)
+- **Técnico em Informática**, Microlins (2008)
+- **Cursos:** Governança de TI, ITIL e COBIT (Fundação Bradesco) e Desenvolvimento de Líderes (Gomes de Matos, 2017)
 
 ## 🏆 Conquistas
 
