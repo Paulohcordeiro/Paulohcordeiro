@@ -37,7 +37,7 @@ Portal educacional do Assentamento Lagoa do Mineiro, feito com os alunos. Reúne
 
 `HTML` `CSS` `JavaScript` `Node.js`
 
-[Acessar o portal](https://fabcampo.com.br) | [Ver o código](https://github.com/paulocunha1009/fabcampo)
+[Acessar o portal](https://fabcampo.com.br) | [Ver o código](https://github.com/Paulohcordeiro/fabcampo)
 
 ### SIDEP-CE
 
@@ -61,12 +61,12 @@ Jogo acessível para estimular e acompanhar habilidades motoras de pessoas com d
 
 `HTML` `CSS` `JavaScript`
 
-[Ver o código](https://github.com/paulocunha1009/clique-bom)
+[Ver o código](https://github.com/Paulohcordeiro/clique-bom)
 
 ### Materiais para a sala de aula
 
-- [Operação AgroVida](https://github.com/paulocunha1009/agrovida-missao-tecnico): Arquitetura e Manutenção de Computadores
-- [Descomplicando Vetores](https://github.com/paulocunha1009/Descomplindo_Vetores): vetores para a Física do Ensino Médio
+- [Operação AgroVida](https://github.com/Paulohcordeiro/agrovida-missao-tecnico): Arquitetura e Manutenção de Computadores
+- [Descomplicando Vetores](https://github.com/Paulohcordeiro/Descomplindo_Vetores): vetores para a Física do Ensino Médio
 
 ## Tecnologias
 
